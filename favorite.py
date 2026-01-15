@@ -1,0 +1,1 @@
+print('I added a new file named favorite.py')
